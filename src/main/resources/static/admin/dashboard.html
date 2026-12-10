@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Admin Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="ADMIN" data-page="dashboard" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Admin Dashboard</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="stats">
+                <div class="stat-card"><div><div class="label">Total Students</div><div class="value" id="statStudents">-</div></div><span class="stat-dot dot-primary"></span></div>
+                <div class="stat-card"><div><div class="label">Total Instructors</div><div class="value" id="statInstructors">-</div></div><span class="stat-dot dot-navy"></span></div>
+                <div class="stat-card"><div><div class="label">Total Courses</div><div class="value" id="statCourses">-</div></div><span class="stat-dot dot-accent"></span></div>
+                <div class="stat-card"><div><div class="label">Enrollments</div><div class="value" id="statEnrollments">-</div></div><span class="stat-dot dot-light"></span></div>
+            </div>
+
+            <div class="section-head">
+                <h2>Recent Enrollments</h2>
+                <a class="btn btn-outline btn-sm" href="enrollments.html">View all</a>
+            </div>
+            <div class="table-card">
+                <table>
+                    <thead><tr><th>ID</th><th>Student</th><th>Course</th><th>Instructor</th><th>Date</th></tr></thead>
+                    <tbody id="recentBody"><tr class="empty-row"><td colspan="5">Loading...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

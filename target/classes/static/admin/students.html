@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Students</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="ADMIN" data-page="students" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Student Management</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="section-head">
+                <div class="toolbar">
+                    <input type="text" class="form-control" id="searchBox" placeholder="Search by name or email...">
+                </div>
+                <button class="btn btn-accent" id="addBtn">+ Add Student</button>
+            </div>
+            <div class="table-card">
+                <table>
+                    <thead><tr><th>ID</th><th>Full Name</th><th>Email</th><th>Joined</th><th>Actions</th></tr></thead>
+                    <tbody id="userBody"><tr class="empty-row"><td colspan="5">Loading...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- Add / Edit student popup -->
+<div class="modal-backdrop" id="userModal">
+    <div class="modal">
+        <div class="modal-head"><h3 id="userModalTitle">Add Student</h3><button class="modal-close" data-close="userModal">&times;</button></div>
+        <form id="userForm" novalidate>
+            <div class="modal-body">
+                <div class="form-error"></div>
+                <div class="form-group"><label>Full name</label><input type="text" id="uName" class="form-control" required></div>
+                <div class="form-group"><label>Email</label><input type="email" id="uEmail" class="form-control" required></div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="uPassword" class="form-control">
+                    <div class="form-hint" id="pwHint">At least 6 characters.</div>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <button type="button" class="btn btn-light" data-close="userModal">Cancel</button>
+                <button type="submit" class="btn btn-primary" id="userSaveBtn">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

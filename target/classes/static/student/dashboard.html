@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Student Dashboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="STUDENT" data-page="dashboard" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Student Dashboard</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="stats">
+                <div class="stat-card"><div><div class="label">Enrolled Courses</div><div class="value" id="statEnrolled">-</div></div><span class="stat-dot dot-primary"></span></div>
+                <div class="stat-card"><div><div class="label">Available Courses</div><div class="value" id="statAvailable">-</div></div><span class="stat-dot dot-accent"></span></div>
+            </div>
+
+            <div class="section-head"><h2>My Enrolled Courses</h2></div>
+            <div class="course-grid" id="courseGrid"><p class="loading">Loading...</p></div>
+        </section>
+    </main>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/student.js"></script>
+</body>
+</html>

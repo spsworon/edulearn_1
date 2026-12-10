@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Course Details</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="STUDENT" data-page="browse" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Course Details</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="details-layout">
+                <div class="details-card" id="detailsCard"><p class="loading" style="padding:24px">Loading...</p></div>
+                <div class="side-card">
+                    <h3>My Enrolled Courses</h3>
+                    <div id="sideList"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/student.js"></script>
+</body>
+</html>

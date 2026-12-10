@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Enrollments</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="ADMIN" data-page="enrollments" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>All Enrollments</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="section-head">
+                <div class="toolbar">
+                    <input type="text" class="form-control" id="searchBox" placeholder="Search student or course...">
+                    <select class="form-control" id="statusFilter" style="width:160px">
+                        <option value="">All statuses</option>
+                        <option value="ACTIVE">Active</option>
+                        <option value="CANCELLED">Cancelled</option>
+                    </select>
+                </div>
+            </div>
+            <div class="table-card">
+                <table>
+                    <thead><tr><th>ID</th><th>Student</th><th>Course</th><th>Instructor</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+                    <tbody id="enrollBody"><tr class="empty-row"><td colspan="7">Loading...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

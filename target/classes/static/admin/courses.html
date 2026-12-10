@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Course Management</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="ADMIN" data-page="courses" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Course Management</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="section-head">
+                <div class="toolbar">
+                    <input type="text" class="form-control" id="searchBox" placeholder="Search courses...">
+                </div>
+                <button class="btn btn-accent" id="addBtn">+ Add Course</button>
+            </div>
+            <div class="table-card">
+                <table>
+                    <thead><tr><th>ID</th><th>Course Title</th><th>Category</th><th>Instructor</th><th>Students</th><th>Actions</th></tr></thead>
+                    <tbody id="courseBody"><tr class="empty-row"><td colspan="6">Loading...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+
+<!-- Add / Edit course popup -->
+<div class="modal-backdrop" id="courseModal">
+    <div class="modal">
+        <div class="modal-head"><h3 id="courseModalTitle">Add Course</h3><button class="modal-close" data-close="courseModal">&times;</button></div>
+        <form id="courseForm" novalidate>
+            <div class="modal-body">
+                <div class="form-error"></div>
+                <div class="form-group"><label>Course title</label><input type="text" id="cTitle" class="form-control" required></div>
+                <div class="form-group"><label>Category</label><input type="text" id="cCategory" class="form-control" placeholder="e.g. Programming"></div>
+                <div class="form-group">
+                    <label>Instructor</label>
+                    <select id="cInstructor" class="form-control"></select>
+                </div>
+                <div class="form-group"><label>Description</label><textarea id="cDescription" class="form-control"></textarea></div>
+            </div>
+            <div class="modal-foot">
+                <button type="button" class="btn btn-light" data-close="courseModal">Cancel</button>
+                <button type="submit" class="btn btn-primary" id="courseSaveBtn">Save</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

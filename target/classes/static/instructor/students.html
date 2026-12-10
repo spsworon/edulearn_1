@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Enrolled Students</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-role="INSTRUCTOR" data-page="students" data-root="../">
+<div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+        <header class="topbar">
+            <h1>Enrolled Students</h1>
+            <div class="user-chip" id="userChip"></div>
+        </header>
+        <section class="content">
+            <div class="section-head">
+                <div class="toolbar">
+                    <select class="form-control" id="courseFilter" style="width:260px">
+                        <option value="">All my courses</option>
+                    </select>
+                </div>
+                <span class="muted" id="countText"></span>
+            </div>
+            <div class="table-card">
+                <table>
+                    <thead><tr><th>Enrollment</th><th>Student</th><th>Email</th><th>Course</th><th>Enrolled On</th></tr></thead>
+                    <tbody id="studentBody"><tr class="empty-row"><td colspan="5">Loading...</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/instructor.js"></script>
+</body>
+</html>
